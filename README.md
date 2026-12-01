@@ -1,16 +1,84 @@
-# React + Vite
+# MindTrail – Web Memory
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## About the Project
 
-Currently, two official plugins are available:
+MindTrail is a personal web memory application that helps users save, organize, search, and revisit useful websites.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+It consists of a React-based dashboard and a Chrome browser extension.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Save webpages using the Chrome extension.
+- Capture webpage title, URL, and text.
+- View saved webpages in the dashboard.
+- Search saved memories.
+- Filter memories by category.
+- Add, edit, and delete memories.
+- Mark memories as favourites.
+- Store memories locally for future access.
 
-## Expanding the Oxlint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Chrome Extension Manifest V3
+- Chrome Storage API
+- Local Storage
+- Vite
+
+## Project Structure
+
+```text
+MindTrail/
+├── extension/
+│   ├── background.js
+│   ├── manifest.json
+│   ├── popup.html
+│   ├── popup.css
+│   └── popup.js
+├── public/
+├── src/
+│   ├── App.jsx
+│   ├── App.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── README.md
+```
+
+## How to Run
+
+### Dashboard
+
+1. Open the project folder in VS Code.
+2. Open the terminal.
+3. Run:
+
+```bash
+npm install
+npm run dev
+```
+
+4. Open the local URL displayed in the terminal.
+
+### Chrome Extension
+
+1. Open Chrome and visit `chrome://extensions/`.
+2. Enable Developer mode.
+3. Click Load unpacked.
+4. Select the `extension` folder inside MindTrail.
+5. Pin the extension to your Chrome toolbar.
+
+## How to Use
+
+1. Open a website in Chrome.
+2. Click the MindTrail extension.
+3. Click Save this page.
+4. Open the MindTrail dashboard.
+5. Search, filter, and manage your saved webpages.
+
+## Project Outcome
+
+MindTrail makes it easier to remember useful websites and revisit previously saved online information.
